@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>City Clubs CMS - الفروع</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #02ab86 0%, #00594f 100%);
+            min-height: 100vh;
+            padding: 20px;
+            direction: rtl;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            color: white;
+            margin-bottom: 40px;
+            padding: 20px;
+        }
+
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .subtitle {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+
+        .branches-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .branch-btn {
+            background: white;
+            border: none;
+            border-radius: 12px;
+            padding: 25px;
+            font-size: 1.3em;
+            font-weight: bold;
+            color: #00594f;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            text-decoration: none;
+            display: block;
+            text-align: center;
+        }
+
+        .branch-btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+            background: linear-gradient(135deg, #02ab86 0%, #00594f 100%);
+            color: white;
+        }
+
+        .branch-btn:active {
+            transform: translateY(-2px);
+        }
+
+        .hq-btn {
+            background: linear-gradient(135deg, #02ab86 0%, #00594f 100%);
+            color: white;
+        }
+
+        .hq-btn:hover {
+            background: linear-gradient(135deg, #00594f 0%, #02ab86 100%);
+            transform: translateY(-5px) scale(1.02);
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2em;
+            }
+
+            .branches-grid {
+                grid-template-columns: 1fr;
+                padding: 10px;
+            }
+
+            .branch-btn {
+                font-size: 1.1em;
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1> City Clubs CMS</h1>
+            <p class="subtitle">نظام إدارة الأندية - اختر الفرع</p>
+        </header>
+
+        <div class="branches-grid">
+            <a href="https://shk.cityclubscms.com/login/index" class="branch-btn" target="_blank">شبين الكوم</a>
+            <a href="https://kfr.cityclubscms.com/login/index" class="branch-btn" target="_blank">كفر الشيخ</a>
+            <a href="https://tnt.cityclubscms.com/login/index" class="branch-btn" target="_blank">طنطا</a>
+            <a href="https://bnh.cityclubscms.com/login/index" class="branch-btn" target="_blank">بنها</a>
+            <a href="https://dmn.cityclubscms.com/login/index" class="branch-btn" target="_blank">دمنهور</a>
+            <a href="https://dmt.cityclubscms.com/login/index" class="branch-btn" target="_blank">دمياط</a>
+            <a href="https://zgz.cityclubscms.com/login/index" class="branch-btn" target="_blank">الزقازيق</a>
+            <a href="https://sdt.cityclubscms.com/login/index" class="branch-btn" target="_blank">السادات</a>
+            <a href="https://shr.cityclubscms.com/login/index" class="branch-btn" target="_blank">الشروق</a>
+            <a href="https://obr.cityclubscms.com/login/index" class="branch-btn" target="_blank">العبور</a>
+            <a href="https://rmd.cityclubscms.com/login/index" class="branch-btn" target="_blank">العاشر من رمضان</a>
+            <a href="https://sus.cityclubscms.com/login/index" class="branch-btn" target="_blank">السويس</a>
+            <a href="https://bns.cityclubscms.com/login/index" class="branch-btn" target="_blank">بني سويف</a>
+            <a href="https://mni.cityclubscms.com/login/index" class="branch-btn" target="_blank">المنيا</a>
+            <a href="https://shg.cityclubscms.com/login/index" class="branch-btn" target="_blank">السوهاج</a>
+            <a href="https://lxr.cityclubscms.com/login/index" class="branch-btn" target="_blank">الأقصر</a>
+            <a href="https://asn.cityclubscms.com/login/index" class="branch-btn" target="_blank">أسوان</a>
+            <a href="https://hq.cityclubscms.com/login/index" class="branch-btn hq-btn" target="_blank">🏛️ HQ - المقر الرئيسي</a>
+        </div>
+    </div>
+</body>
+</html>
